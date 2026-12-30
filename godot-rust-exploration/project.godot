@@ -13,7 +13,7 @@ config_version=5
 config/name="godot-rust-exploration"
 run/main_scene="uid://cxodd60q2ttnj"
 config/features=PackedStringArray("4.8", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://icon.png"
 
 [display]
 
