@@ -21,13 +21,13 @@ pub struct BallRack {
     /// MeshInstance3D child named `MeshInstance3D`.
     #[export(file = "*.tscn")]
     #[var(set = set_ball_scene)]
-    #[init(val = "res://src/Ball.tscn".into())]
+    #[init(val = "res://src/Ball/Ball.tscn".into())]
     ball_scene: GString,
 
     /// Imported model supplying the meshes and the rack layout.
     #[export(file)]
     #[var(set = set_ball_source)]
-    #[init(val = "res://assets/balls.blend".into())]
+    #[init(val = "res://assets/balls.glb".into())]
     ball_source: GString,
 
     /// Inspector checkbox that rebuilds the rack and unticks itself again, to

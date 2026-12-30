@@ -15,14 +15,15 @@ sky_material = SubResource("ProceduralSkyMaterial_57qmd")
 
 [sub_resource type="Environment" id="Environment_g4v7s"]
 background_mode = 2
-background_energy_multiplier = 1.34
+background_energy_multiplier = 0.35
 sky = SubResource("Sky_yf5fn")
-ambient_light_source = 3
-ambient_light_energy = 2.98
+ambient_light_source = 2
+ambient_light_color = Color(0.92, 0.87, 0.78, 1)
+ambient_light_energy = 0.32
 reflected_light_source = 2
-tonemap_mode = 1
-tonemap_exposure = 1.57
-tonemap_white = 2.57
+tonemap_mode = 3
+tonemap_exposure = 1.0
+tonemap_white = 2.0
 ssr_enabled = true
 ssao_enabled = true
 ssil_enabled = true
@@ -50,7 +51,7 @@ transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.01808786
 
 [node name="BallRack" parent="." unique_id=1773722205 instance=ExtResource("3_t51gg")]
 ball_scene = "uid://h3hy2o6urnnl"
-ball_source = "uid://bvipwbht1kois"
+ball_source = "res://assets/balls.glb"
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
 
 [node name="CameraRig" type="CameraRig" parent="." unique_id=1555427363]
@@ -166,26 +167,49 @@ transform = Transform3D(0.28901717, 0, -0.9573239, 0, 1, 0, 0.9573239, 0, 0.2890
 [node name="ExitPrompt" type="ExitPrompt" parent="." unique_id=1687710254]
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=742922923]
-transform = Transform3D(1, 0, 0, 0, -0.0064116716, 0.99997944, 0, -0.99997944, -0.0064116716, 0, 56.35935, 0)
-light_energy = 11.887
-light_indirect_energy = 5.912
-light_size = 0.266
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 48.0, 0)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.7
+light_indirect_energy = 1.2
+light_size = 1.0
 shadow_enabled = true
-spot_range = 52.908337
+shadow_bias = 0.08
+spot_range = 65.0
+spot_attenuation = 1.1
+spot_angle = 52.0
+spot_angle_attenuation = 0.85
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2045804688]
-transform = Transform3D(1, 0, 0, 0, -0.0064116716, 0.99997944, 0, -0.99997944, -0.0064116716, 0, 56.946056, -21.777597)
-light_energy = 12.028
-light_indirect_energy = 5.912
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 48.0, -21.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.7
+light_indirect_energy = 1.2
+light_size = 1.0
 shadow_enabled = true
-spot_range = 52.908337
+shadow_bias = 0.08
+spot_range = 65.0
+spot_attenuation = 1.1
+spot_angle = 52.0
+spot_angle_attenuation = 0.85
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1240390538]
-transform = Transform3D(1, 0, 0, 0, -0.0064116716, 0.99997944, 0, -0.99997944, -0.0064116716, 0, 54.398174, 20.842054)
-light_energy = 12.075
-light_indirect_energy = 5.912
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 48.0, 21.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.7
+light_indirect_energy = 1.2
+light_size = 1.0
 shadow_enabled = true
-spot_range = 52.908337
+shadow_bias = 0.08
+spot_range = 65.0
+spot_attenuation = 1.1
+spot_angle = 52.0
+spot_angle_attenuation = 0.85
+
+[node name="RoomFillLight" type="DirectionalLight3D" parent="." unique_id=1740390539]
+transform = Transform3D(0.8660254, -0.35355338, 0.35355338, 0, 0.70710677, 0.70710677, -0.5, -0.6123724, 0.6123724, 0, 60, 0)
+light_color = Color(0.95, 0.92, 0.88, 1)
+light_energy = 0.28
+shadow_enabled = false
 
 [editable path="billard-room"]
 [editable path="billard-table"]

@@ -42,8 +42,8 @@ impl ICanvasLayer for ExitPrompt {
 
         let mut buttons = HBoxContainer::new_alloc();
         buttons.add_theme_constant_override("separation", 12);
-        let mut continue_button = Self::wide_button("Continuar");
-        let mut leave_button = Self::wide_button("Voltar ao menu");
+        let continue_button = Self::wide_button("Continuar");
+        let leave_button = Self::wide_button("Voltar ao menu");
         buttons.add_child(&continue_button);
         buttons.add_child(&leave_button);
         column.add_child(&buttons);
